@@ -193,7 +193,7 @@ sudo python setup.py install
 }
 </code></pre><p>Here the user can define settings of how he wants to run this experiment.<br>
 Expecially important are the four functions that the user has to provide to the system to adapt it to its specific target environment - you can see our examples for this in the provided crowdnav experiment folders.</p><pre><code>
-# Defines the settings for the modules used in the workflow
+    # Defines the settings for the modules used in the workflow
 configuration = {
     # If we use the Spark preprocessor, we have to define this sparkConfig
     "spark": {
@@ -275,19 +275,6 @@ step_explorer = {
     }
 }
 </code></pre><p>If the user wants to use the <code>step</code> strategy, this part is needed to tell RTX which knob values should be tested and in which range (here we test <code>variable_name</code> from 0.0 to 0.4 in steps of 0.1)</p></div>
-    <div class="ui-toc dropup unselectable hidden-print" style="display:none;">
-        <div class="pull-right dropdown">
-            <a id="tocLabel" class="ui-toc-label btn btn-default" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false" title="Table of content">
-                <i class="fa fa-bars"></i>
-            </a>
-            <ul id="ui-toc" class="ui-toc-dropdown dropdown-menu" aria-labelledby="tocLabel">
-                <div class="toc"><ul class="nav"><li class=""><a href="#self-adaptation-based-on-big-data-analytics--a-model-problem-and-tool">Self-Adaptation Based on Big Data Analytics : A Model Problem and Tool</a><ul class="nav"><li class=""><a href="#overview">Overview</a></li><li class=""><a href="#getting-started-guide">Getting started guide</a></li><li class=""><a href="#step-by-step-instructions">Step-by-step instructions</a></li><li class=""><a href="#further-details">Further details</a><ul class="nav"><li class=""><a href="#rtx-abstractions">RTX - Abstractions</a></li><li class=""><a href="#rtx-definitionpy">RTX - definition.py</a></li></ul></li></ul></li></ul></div><div class="toc-menu"><a class="expand-toggle" href="#">Expand all</a><a class="back-to-top" href="#">Back to top</a><a class="go-to-bottom" href="#">Go to bottom</a></div>
-            </ul>
-        </div>
-    </div>
-    <div id="ui-toc-affix" class="ui-affix-toc ui-toc-dropdown unselectable hidden-print" data-spy="affix" style="top:17px;display:none;"  >
-        <div class="toc"><ul class="nav"><li class=""><a href="#self-adaptation-based-on-big-data-analytics--a-model-problem-and-tool">Self-Adaptation Based on Big Data Analytics : A Model Problem and Tool</a><ul class="nav"><li class=""><a href="#overview">Overview</a></li><li class=""><a href="#getting-started-guide">Getting started guide</a></li><li class=""><a href="#step-by-step-instructions">Step-by-step instructions</a></li><li class=""><a href="#further-details">Further details</a><ul class="nav"><li class=""><a href="#rtx-abstractions">RTX - Abstractions</a></li><li class=""><a href="#rtx-definitionpy">RTX - definition.py</a></li></ul></li></ul></li></ul></div><div class="toc-menu"><a class="expand-toggle" href="#">Expand all</a><a class="back-to-top" href="#">Back to top</a><a class="go-to-bottom" href="#">Go to bottom</a></div>
-    </div>
 </body>
 
 </html>
