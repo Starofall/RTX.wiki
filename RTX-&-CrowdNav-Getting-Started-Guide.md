@@ -80,7 +80,7 @@ sudo python setup.py install
 <li>Run the following commands within the RTX folder:<pre><code>sudo python setup.py install
 </code></pre>
 </li>
-<li>If everything worked, you can now run experiments - e.g. by using:<pre><code>python rtx.py start crowdnav-sequential
+<li>If everything worked, you can now run experiments - e.g. by using:<pre><code>python rtx.py start examples/crowdnav-sequential
 </code></pre>
 </li>
 </ol><h6 id="special-notes"><a class="anchor hidden-xs" href="#special-notes" title="special-notes"><span class="octicon octicon-link"></span></a>Special Notes</h6><ul>
